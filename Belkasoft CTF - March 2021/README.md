@@ -524,7 +524,7 @@ Anit Ghosh.
 ```
 Scrolling through we find evidence of Anit reaching out to people for the technical documentation. Here is the earliest email, sent to John on 05 Nov 2020 14:21:56 -0500.
 
-In the specified format it would be **2021-07-07 17:07:07 UTC**.
+In the specified format (converting -0500 to UTC) it would be **2020-11-05 19:21:56 UTC**.
 
 4. What 3 employees should be asked questions about unauthorized requests from the suspect? Format: First Last, First Last, First Last
 
